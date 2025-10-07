@@ -1,0 +1,18 @@
+{
+  "name": "ontor",
+  "email": "ontor3@qaharbor.com",
+  "password": "12345",
+  "day": "10",
+  "month": "5",
+  "year": "1990",
+  "firstName": "ontor",
+  "lastName": "qaharbor",
+  "company": "qaharbor",
+  "address1": "123 street",
+  "address2": "apt 123",
+  "country": "Canada",
+  "state": "ontario",
+  "city": "toronto",
+  "zipcode": "12345",
+  "mobile": "1234567890"
+}
